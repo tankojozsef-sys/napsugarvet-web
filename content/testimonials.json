@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Kovács Éva",
+    "location": "Esztergom",
+    "text": "Dr. Pálinkási Csaba rendkívül gondos és empatikus orvos. A kutyám kezelése során maximálisan szakszerű volt, és mindvégig éreztem, hogy valóban törődik az állatokkal. Melegen ajánlom mindenkinek!",
+    "rating": 5,
+    "animal": "Kutya"
+  },
+  {
+    "id": "2",
+    "name": "Szabó Péter",
+    "location": "Dorog",
+    "text": "Sürgős esetben azonnal fogadtak minket. A macskám műtéte után a gyógyulás is rendkívül gyors volt. Köszönöm a precíz ellátást és a követő konzultációkat!",
+    "rating": 5,
+    "animal": "Macska"
+  },
+  {
+    "id": "3",
+    "name": "Nagy Katalin",
+    "location": "Nyergesújfalu",
+    "text": "Régóta járunk a rendelőbe. Az orvos mindig megmagyarázza, mi történik, és miért. Soha nem érezzük, hogy sietne. A modern felszereltség is nagyon megnyerő.",
+    "rating": 5,
+    "animal": "Kutya"
+  }
+]

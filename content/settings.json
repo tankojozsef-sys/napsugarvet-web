@@ -1,0 +1,18 @@
+{
+  "siteName": "Napsugár Vet Állatorvosi Rendelő",
+  "gtmId": "GTM-XXXXXXX",
+  "phone": "+36 20 236 6197",
+  "email": "napsugarvet@gmail.com",
+  "address": "2500 Esztergom, Hősök tere 6.",
+  "facebook": "https://www.facebook.com/napsugarvet/",
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2696.2!2d18.7411!3d47.7847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDfCsDQ3JzA1LjAiTiAxOMKwNDQnMjkuOCJF!5e0!3m2!1shu!2shu!4v1234567890",
+  "openingHours": [
+    {"day": "Hétfő", "hours": "08:00–12:00, 14:00–18:00"},
+    {"day": "Kedd", "hours": "08:00–12:00, 14:00–18:00"},
+    {"day": "Szerda", "hours": "08:00–12:00, 14:00–18:00"},
+    {"day": "Csütörtök", "hours": "08:00–12:00, 14:00–18:00"},
+    {"day": "Péntek", "hours": "08:00–12:00, 14:00–16:00"},
+    {"day": "Szombat", "hours": "Zárva"},
+    {"day": "Vasárnap", "hours": "Zárva"}
+  ]
+}

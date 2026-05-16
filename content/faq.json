@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "question": "Mikor kell állatorvoshoz vinnem a kedvencemet?",
+    "answer": "Azonnal keressen fel minket, ha kedvence hirtelen levert, nem eszik, hány, hasmenése van, nehezen lélegzik, vagy balesetet szenvedett. Éves szűrővizsgálat minden egészséges állatnak ajánlott. Kölyköknél és idősebb állatoknál sűrűbb ellenőrzés javasolt."
+  },
+  {
+    "id": "2",
+    "question": "Milyen állatokat kezelnek a rendelőben?",
+    "answer": "Elsősorban kutyákat és macskákat látunk el. Kisállatokkal (nyúl, tengerimalac, hörcsög) kapcsolatban kérjük, előzetesen érdeklődjön telefonon."
+  },
+  {
+    "id": "3",
+    "question": "Szükséges-e előzetesen időpontot foglalni?",
+    "answer": "Sürgős esetekben azonnal fogadjuk Önöket bejelentkezés nélkül is. Nem sürgős esetekre kérjük, foglaljon időpontot telefonon, hogy a várakozást minimalizáljuk."
+  },
+  {
+    "id": "4",
+    "question": "Mikor kell védőoltás a kutyámnak?",
+    "answer": "Az alapvédőoltásokat kiskutya korban (6-8 hetesen) kezdik, majd évente emlékeztetők szükségesek. A veszettség elleni oltás törvényileg kötelező Magyarországon. Kérjük, hozza magával az előző oltási könyvet!"
+  },
+  {
+    "id": "5",
+    "question": "Mibe kerül egy átlagos vizsgálat?",
+    "answer": "Az árakról kérjük, érdeklődjön telefonon, mivel a kezelés típusától és a szükséges beavatkozásoktól függ. Igyekszünk mindig igazságos és átlátható árazást alkalmazni."
+  },
+  {
+    "id": "6",
+    "question": "Van parkolási lehetőség a rendelő közelében?",
+    "answer": "Igen, a Hősök tere és a környező utcák parkolási lehetőséget biztosítanak. A rendelő könnyen megközelíthető autóval és tömegközlekedéssel egyaránt."
+  }
+]
