@@ -1,0 +1,30 @@
+export const siteConfig = {
+  name: "Napsugár Vet Állatorvosi Rendelő",
+  shortName: "Napsugár Vet",
+  description:
+    "Modern állatorvosi ellátás Esztergomban. Dr. Pálinkási Csaba — empátia, szakértelem és korszerű diagnosztika egy helyen.",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://napsugarvet.hu",
+  phone: "+36 20 236 6197",
+  phoneRaw: "+36202366197",
+  email: "napsugarvet@gmail.com",
+  address: "2500 Esztergom, Hősök tere 6.",
+  facebook: "https://www.facebook.com/napsugarvet/",
+  doctor: "Dr. Pálinkási Csaba",
+  areaServed: [
+    "Esztergom",
+    "Dorog",
+    "Nyergesújfalu",
+    "Tát",
+    "Tokod",
+    "Pilismarót",
+    "Dömös",
+    "Kesztölc",
+    "Piliscsév",
+    "Lábatlan",
+    "Süttő",
+  ],
+  geo: {
+    latitude: 47.7847,
+    longitude: 18.7411,
+  },
+}
